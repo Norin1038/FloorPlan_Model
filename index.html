@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Floor Plan Generator Model Develop</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="page">
+
+  <!-- ── TOP BAR ── -->
+  <nav class="topbar">
+    <div class="topbar-left">
+      <div class="logo-box">
+        <svg viewBox="0 0 24 24"><path d="M3 3h8v8H3V3zm0 10h8v8H3v-8zm10-10h8v8h-8V3zm0 10h4v4h-4v-4zm4 4h4v4h-4v-4zm-4 4h4v-4h-4v4z"/></svg>
+      </div>
+      <div>
+        <div class="brand-name">Floor Plan Generator Model Develop</div>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- ── MAIN 3-COLUMN GRID ── -->
+  <div class="main-grid">
+
+    <!-- ══════════════════════════════
+         LEFT COLUMN
+    ══════════════════════════════ -->
+    <div class="col-left">
+
+      <!-- Project Info -->
+      <div class="card info-card">
+        <div class="card-label">Project Overview</div>
+        <div class="project-title">Floor Plan<br><em>Generated</em><br>Model Develop</div>
+        <div class="project-subtitle">Conditional GAN · Deep Learning</div>
+        <p class="project-desc">
+          An intelligent web application that uses a <strong>Conditional Generative
+          Adversarial Network (CGAN)</strong> trained on real Pakistani housing data to
+          automatically generate custom floor plans based on plot size and room
+          configuration. The <strong>Generator</strong> and <strong>Discriminator</strong>
+          networks compete until the model learns to produce realistic, architect-quality
+          floor plan images on demand.
+        </p>
+        <div class="tags">
+          <span class="tag hi">CGAN · TensorFlow</span>
+          <span class="tag hi">Django 4.x</span>
+          <span class="tag hi">PostgreSQL</span>
+          <span class="tag">Python 3.10</span>
+          <span class="tag">pgAdmin 4</span>
+          <span class="tag">Anaconda</span>
+          <span class="tag">NumPy · Pillow</span>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="stats-row">
+        <div class="stat">
+          <div class="stat-n">3</div>
+          <div class="stat-l">Plot Sizes</div>
+        </div>
+        <div class="stat">
+          <div class="stat-n">CGAN</div>
+          <div class="stat-l">AI Model</div>
+        </div>
+        <div class="stat">
+          <div class="stat-n">256²</div>
+          <div class="stat-l">Output (px)</div>
+        </div>
+      </div>
+
+      <!-- Tech Stack -->
+      <div class="card tech-card">
+        <div class="card-label">Technology Stack</div>
+        <div class="tech-item">
+          <span class="tech-icon">🐍</span>
+          <div><div class="tech-name">Python 3.10</div><div class="tech-role">Core language</div></div>
+          <span class="tech-badge">v3.10</span>
+        </div>
+        <div class="tech-item">
+          <span class="tech-icon">🌐</span>
+          <div><div class="tech-name">Django 4.x</div><div class="tech-role">Web framework &amp; auth</div></div>
+          <span class="tech-badge">Backend</span>
+        </div>
+        <div class="tech-item">
+          <span class="tech-icon">🗄️</span>
+          <div><div class="tech-name">PostgreSQL + pgAdmin 4</div><div class="tech-role">Database &amp; visual management</div></div>
+          <span class="tech-badge">Database</span>
+        </div>
+        <div class="tech-item">
+          <span class="tech-icon">🔬</span>
+          <div><div class="tech-name">TensorFlow 2.15</div><div class="tech-role">CGAN training &amp; inference</div></div>
+          <span class="tech-badge">AI / ML</span>
+        </div>
+        <div class="tech-item">
+          <span class="tech-icon">🖼️</span>
+          <div><div class="tech-name">NumPy · Pillow · OpenCV</div><div class="tech-role">Image processing pipeline</div></div>
+          <span class="tech-badge">Vision</span>
+        </div>
+        <div class="tech-item">
+          <span class="tech-icon">📦</span>
+          <div><div class="tech-name">Anaconda / Conda</div><div class="tech-role">Environment &amp; packages</div></div>
+          <span class="tech-badge">DevEnv</span>
+        </div>
+      </div>
+
+    </div><!-- /col-left -->
+
+
+    <!-- ══════════════════════════════
+         CENTER COLUMN
+    ══════════════════════════════ -->
+    <div class="col-center">
+
+      <!-- ── BLUEPRINT HERO ── -->
+      <div class="blueprint-card">
+        <div class="bp-header">
+          <div class="bp-title">
+            <div class="bp-dot"></div>
+            Floor plan generated model develop
+          </div>
+          <div class="bp-badge">10 Marla · Ground Floor</div>
+        </div>
+
+        <div class="bp-svg-wrap">
+          <!-- Full detailed floor plan SVG -->
+          <svg viewBox="0 0 600 430" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+            <!-- ── outer walls (thick) ── -->
+            <rect x="20" y="20" width="560" height="390" stroke="#c9a227" stroke-width="3" fill="rgba(10,21,32,0.6)"/>
+
+            <!-- ── internal walls ── -->
+            <!-- Vertical center wall -->
+            <line x1="300" y1="20"  x2="300" y2="250" stroke="#c9a227" stroke-width="1.8"/>
+            <!-- Horizontal floor divider -->
+            <line x1="20"  y1="250" x2="580" y2="250" stroke="#c9a227" stroke-width="2.2"/>
+            <!-- Top-right vertical -->
+            <line x1="440" y1="20"  x2="440" y2="250" stroke="#c9a227" stroke-width="1.8"/>
+            <!-- Bottom verticals -->
+            <line x1="160" y1="250" x2="160" y2="410" stroke="#c9a227" stroke-width="1.8"/>
+            <line x1="360" y1="250" x2="360" y2="410" stroke="#c9a227" stroke-width="1.8"/>
+            <line x1="460" y1="250" x2="460" y2="410" stroke="#c9a227" stroke-width="1.8"/>
+            <!-- Top horizontal (sub room) -->
+            <line x1="20"  y1="130" x2="300" y2="130" stroke="#c9a227" stroke-width="1.4"/>
+            <!-- Stair box -->
+            <rect x="300" y="150" width="100" height="100" stroke="#c9a227" stroke-width="1.2" stroke-dasharray="6,3"/>
+
+            <!-- ── DOOR ARCS ── -->
+            <!-- Master bedroom door -->
+            <path d="M120 130 Q120 100 150 100" stroke="#c9a227" stroke-width="1" stroke-dasharray="3,2" fill="none"/>
+            <line x1="120" y1="130" x2="120" y2="100" stroke="#c9a227" stroke-width=".8"/>
+            <!-- Lounge door -->
+            <path d="M370 20 Q370 50 400 50" stroke="#c9a227" stroke-width="1" stroke-dasharray="3,2" fill="none"/>
+            <line x1="370" y1="20" x2="400" y2="20" stroke="#c9a227" stroke-width=".8"/>
+            <!-- Bedroom 2 door -->
+            <path d="M300 200 Q328 200 328 230" stroke="#c9a227" stroke-width="1" stroke-dasharray="3,2" fill="none"/>
+            <!-- Kitchen door -->
+            <path d="M210 250 Q210 278 240 278" stroke="#c9a227" stroke-width="1" stroke-dasharray="3,2" fill="none"/>
+            <!-- Bath door -->
+            <path d="M460 310 Q488 310 488 340" stroke="#c9a227" stroke-width="1" stroke-dasharray="3,2" fill="none"/>
+
+            <!-- ── WINDOW MARKS ── -->
+            <!-- Top wall windows -->
+            <line x1="60"  y1="20" x2="100" y2="20" stroke="#c9a227" stroke-width="3"/>
+            <line x1="70"  y1="16" x2="70"  y2="24" stroke="#c9a227" stroke-width="1.2"/>
+            <line x1="90"  y1="16" x2="90"  y2="24" stroke="#c9a227" stroke-width="1.2"/>
+            <line x1="340" y1="20" x2="380" y2="20" stroke="#c9a227" stroke-width="3"/>
+            <line x1="350" y1="16" x2="350" y2="24" stroke="#c9a227" stroke-width="1.2"/>
+            <line x1="370" y1="16" x2="370" y2="24" stroke="#c9a227" stroke-width="1.2"/>
+            <line x1="460" y1="20" x2="510" y2="20" stroke="#c9a227" stroke-width="3"/>
+            <line x1="475" y1="16" x2="475" y2="24" stroke="#c9a227" stroke-width="1.2"/>
+            <line x1="495" y1="16" x2="495" y2="24" stroke="#c9a227" stroke-width="1.2"/>
+            <!-- Left wall window -->
+            <line x1="20" y1="300" x2="20" y2="350" stroke="#c9a227" stroke-width="3"/>
+            <line x1="16" y1="315" x2="24" y2="315" stroke="#c9a227" stroke-width="1.2"/>
+            <line x1="16" y1="335" x2="24" y2="335" stroke="#c9a227" stroke-width="1.2"/>
+            <!-- Right wall window -->
+            <line x1="580" y1="60"  x2="580" y2="110" stroke="#c9a227" stroke-width="3"/>
+            <line x1="576" y1="75"  x2="584" y2="75"  stroke="#c9a227" stroke-width="1.2"/>
+            <line x1="576" y1="95"  x2="584" y2="95"  stroke="#c9a227" stroke-width="1.2"/>
+            <!-- Bottom wall window -->
+            <line x1="200" y1="410" x2="260" y2="410" stroke="#c9a227" stroke-width="3"/>
+            <line x1="215" y1="406" x2="215" y2="414" stroke="#c9a227" stroke-width="1.2"/>
+            <line x1="245" y1="406" x2="245" y2="414" stroke="#c9a227" stroke-width="1.2"/>
+
+            <!-- ── ROOM LABELS ── -->
+            <!-- Master Bedroom (top-left) -->
+            <text x="50"  y="80"  fill="#c9a227" font-size="11" font-family="monospace" font-weight="bold" opacity=".9">MASTER</text>
+            <text x="50"  y="95"  fill="#c9a227" font-size="11" font-family="monospace" font-weight="bold" opacity=".9">BEDROOM</text>
+            <text x="50"  y="122" fill="#c9a227" font-size="9"  font-family="monospace" opacity=".5">18′ × 14′</text>
+
+            <!-- Bedroom 2 (top-mid) -->
+            <text x="135" y="160" fill="#c9a227" font-size="10" font-family="monospace" font-weight="bold" opacity=".9">BEDROOM 2</text>
+            <text x="135" y="174" fill="#c9a227" font-size="9"  font-family="monospace" opacity=".5">14′ × 12′</text>
+
+            <!-- Lounge (top-right large) -->
+            <text x="320" y="105" fill="#c9a227" font-size="11" font-family="monospace" font-weight="bold" opacity=".9">DRAWING</text>
+            <text x="320" y="120" fill="#c9a227" font-size="11" font-family="monospace" font-weight="bold" opacity=".9">LOUNGE</text>
+            <text x="320" y="136" fill="#c9a227" font-size="9"  font-family="monospace" opacity=".5">22′ × 18′</text>
+
+            <!-- Staircase label -->
+            <text x="310" y="196" fill="#c9a227" font-size="8.5" font-family="monospace" opacity=".6">STAIR</text>
+            <text x="310" y="208" fill="#c9a227" font-size="8.5" font-family="monospace" opacity=".6">CASE</text>
+            <!-- stair lines -->
+            <line x1="300" y1="165" x2="400" y2="165" stroke="#c9a227" stroke-width=".6" opacity=".4"/>
+            <line x1="300" y1="180" x2="400" y2="180" stroke="#c9a227" stroke-width=".6" opacity=".4"/>
+            <line x1="300" y1="195" x2="400" y2="195" stroke="#c9a227" stroke-width=".6" opacity=".4"/>
+            <line x1="300" y1="210" x2="400" y2="210" stroke="#c9a227" stroke-width=".6" opacity=".4"/>
+            <line x1="300" y1="225" x2="400" y2="225" stroke="#c9a227" stroke-width=".6" opacity=".4"/>
+            <line x1="300" y1="240" x2="400" y2="240" stroke="#c9a227" stroke-width=".6" opacity=".4"/>
+
+            <!-- Kitchen (bottom-mid) -->
+            <text x="185" y="310" fill="#c9a227" font-size="10" font-family="monospace" font-weight="bold" opacity=".9">KITCHEN</text>
+            <text x="185" y="324" fill="#c9a227" font-size="9"  font-family="monospace" opacity=".5">16′ × 12′</text>
+            <!-- kitchen counter symbol -->
+            <rect x="165" y="254" width="190" height="12" stroke="#c9a227" stroke-width=".8" fill="rgba(201,162,39,.08)"/>
+            <rect x="165" y="254" width="48" height="12" stroke="#c9a227" stroke-width=".6" fill="rgba(201,162,39,.12)"/>
+            <circle cx="175" cy="260" r="4" stroke="#c9a227" stroke-width=".8" fill="none"/>
+            <circle cx="190" cy="260" r="4" stroke="#c9a227" stroke-width=".8" fill="none"/>
+
+            <!-- Garage (bottom-left) -->
+            <text x="45"  y="315" fill="#c9a227" font-size="10" font-family="monospace" font-weight="bold" opacity=".9">GARAGE</text>
+            <text x="45"  y="329" fill="#c9a227" font-size="9"  font-family="monospace" opacity=".5">20′ × 14′</text>
+            <!-- car symbol simple -->
+            <rect x="42" y="345" width="80" height="36" rx="6" stroke="#c9a227" stroke-width=".8" fill="rgba(201,162,39,.05)"/>
+            <rect x="56" y="337" width="52" height="14" rx="3" stroke="#c9a227" stroke-width=".7" fill="rgba(201,162,39,.05)"/>
+            <circle cx="58"  cy="384" r="8" stroke="#c9a227" stroke-width=".8" fill="rgba(201,162,39,.08)"/>
+            <circle cx="106" cy="384" r="8" stroke="#c9a227" stroke-width=".8" fill="rgba(201,162,39,.08)"/>
+
+            <!-- Bedroom 3 (bottom-mid right) -->
+            <text x="370" y="310" fill="#c9a227" font-size="10" font-family="monospace" font-weight="bold" opacity=".9">BEDROOM 3</text>
+            <text x="370" y="324" fill="#c9a227" font-size="9"  font-family="monospace" opacity=".5">14′ × 12′</text>
+            <!-- bed symbol -->
+            <rect x="365" y="338" width="82" height="50" rx="3" stroke="#c9a227" stroke-width=".8" fill="rgba(201,162,39,.05)"/>
+            <rect x="365" y="338" width="82" height="16" rx="3" stroke="#c9a227" stroke-width=".7" fill="rgba(201,162,39,.1)"/>
+            <line x1="405" y1="354" x2="405" y2="388" stroke="#c9a227" stroke-width=".7" opacity=".5"/>
+
+            <!-- Bathroom (bottom-right) -->
+            <text x="468" y="290" fill="#c9a227" font-size="9" font-family="monospace" font-weight="bold" opacity=".9">BATH</text>
+            <text x="468" y="303" fill="#c9a227" font-size="8" font-family="monospace" opacity=".5">8′ × 6′</text>
+            <!-- bath symbol -->
+            <rect x="467" y="315" width="90" height="50" rx="4" stroke="#c9a227" stroke-width=".8" fill="rgba(201,162,39,.05)"/>
+            <rect x="474" y="322" width="50" height="28" rx="3" stroke="#c9a227" stroke-width=".7" fill="rgba(201,162,39,.07)"/>
+            <circle cx="536" cy="336" r="8" stroke="#c9a227" stroke-width=".8" fill="rgba(201,162,39,.06)"/>
+
+            <!-- ── DIMENSION LINES ── -->
+            <!-- Horizontal top -->
+            <line x1="20"  y1="8"   x2="580" y2="8"   stroke="#c9a227" stroke-width=".6" opacity=".35"/>
+            <line x1="20"  y1="5"   x2="20"  y2="11"  stroke="#c9a227" stroke-width=".6" opacity=".35"/>
+            <line x1="580" y1="5"   x2="580" y2="11"  stroke="#c9a227" stroke-width=".6" opacity=".35"/>
+            <text x="285" y="6"  fill="#c9a227" font-size="7" font-family="monospace" opacity=".5">56′ — 0″</text>
+            <!-- Vertical left -->
+            <line x1="8"   y1="20"  x2="8"   y2="410" stroke="#c9a227" stroke-width=".6" opacity=".35"/>
+            <line x1="5"   y1="20"  x2="11"  y2="20"  stroke="#c9a227" stroke-width=".6" opacity=".35"/>
+            <line x1="5"   y1="410" x2="11"  y2="410" stroke="#c9a227" stroke-width=".6" opacity=".35"/>
+
+            <!-- ── COMPASS ROSE ── -->
+            <g transform="translate(540,390)">
+              <circle cx="0" cy="0" r="22" stroke="#c9a227" stroke-width=".8" fill="rgba(10,21,32,.8)"/>
+              <line x1="0" y1="-18" x2="0" y2="18"  stroke="#c9a227" stroke-width=".8" opacity=".5"/>
+              <line x1="-18" y1="0" x2="18" y2="0"  stroke="#c9a227" stroke-width=".8" opacity=".5"/>
+              <polygon points="0,-16 4,-6 0,-2 -4,-6" fill="#c9a227" opacity=".9"/>
+              <polygon points="0,16 4,6 0,2 -4,6" fill="#c9a227" opacity=".35"/>
+              <text x="-3" y="-19" fill="#c9a227" font-size="7" font-family="monospace" font-weight="bold">N</text>
+            </g>
+
+            <!-- ── SCALE BAR ── -->
+            <g transform="translate(40,420)">
+              <line x1="0" y1="0" x2="100" y2="0" stroke="#c9a227" stroke-width="1" opacity=".5"/>
+              <line x1="0" y1="-4" x2="0"   y2="4" stroke="#c9a227" stroke-width="1" opacity=".5"/>
+              <line x1="50" y1="-3" x2="50" y2="3" stroke="#c9a227" stroke-width=".8" opacity=".4"/>
+              <line x1="100" y1="-4" x2="100" y2="4" stroke="#c9a227" stroke-width="1" opacity=".5"/>
+              <text x="38" y="-6" fill="#c9a227" font-size="7" font-family="monospace" opacity=".5">0   10   20 ft</text>
+            </g>
+
+            <!-- ── TITLE BLOCK (bottom right) ── -->
+            <rect x="390" y="380" width="170" height="40" stroke="#c9a227" stroke-width=".8" fill="rgba(10,21,32,.9)" opacity=".9"/>
+            <line x1="390" y1="392" x2="560" y2="392" stroke="#c9a227" stroke-width=".5" opacity=".4"/>
+            <text x="398" y="390" fill="#c9a227" font-size="7.5" font-family="monospace" font-weight="bold" opacity=".8">AI FLOOR PLAN GENERATOR</text>
+            <text x="398" y="402" fill="#c9a227" font-size="7"   font-family="monospace" opacity=".5">FAST NUCES  |  10 MARLA  |  GF</text>
+            <text x="398" y="413" fill="#c9a227" font-size="7"   font-family="monospace" opacity=".5">DRAWING No. FP-10M-GF-001</text>
+          </svg>
+        </div>
+
+        <!-- Legend -->
+        <div class="bp-legend">
+          <div class="legend-item">
+            <div class="legend-room">Master Bed</div>
+            <div class="legend-size">18′ × 14′</div>
+          </div>
+          <div class="legend-item">
+            <div class="legend-room">Lounge</div>
+            <div class="legend-size">22′ × 18′</div>
+          </div>
+          <div class="legend-item">
+            <div class="legend-room">Kitchen</div>
+            <div class="legend-size">16′ × 12′</div>
+          </div>
+          <div class="legend-item">
+            <div class="legend-room">Garage</div>
+            <div class="legend-size">20′ × 14′</div>
+          </div>
+        </div>
+      </div><!-- /blueprint-card -->
+
+      <!-- Pipeline -->
+      <div class="card pipeline-card">
+        <div class="card-label">System Pipeline — How It Works</div>
+        <div class="pipe-steps">
+          <div class="pipe-step">
+            <div class="pipe-n">01</div>
+            <div class="pipe-t">User Input</div>
+            <div class="pipe-d">Plot size &amp; room config submitted via Django form</div>
+          </div>
+          <div class="pipe-step">
+            <div class="pipe-n">02</div>
+            <div class="pipe-t">Condition</div>
+            <div class="pipe-d">Requirements encoded as numeric condition vector</div>
+          </div>
+          <div class="pipe-step">
+            <div class="pipe-n">03</div>
+            <div class="pipe-t">CGAN</div>
+            <div class="pipe-d">Generator synthesises a unique floor plan from noise + condition</div>
+          </div>
+          <div class="pipe-step">
+            <div class="pipe-n">04</div>
+            <div class="pipe-t">Image</div>
+            <div class="pipe-d">256×256 PNG served to browser via Django media</div>
+          </div>
+          <div class="pipe-step">
+            <div class="pipe-n">05</div>
+            <div class="pipe-t">DB Saved</div>
+            <div class="pipe-d">Request &amp; image path stored in PostgreSQL</div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /col-center -->
+
+
+    <!-- ══════════════════════════════
+         RIGHT COLUMN
+    ══════════════════════════════ -->
+    <div class="col-right">
+
+      <!-- Team -->
+      <div class="card">
+        <div class="card-label">Project Team</div>
+
+        <div style="display:flex;flex-direction:column;gap:10px;">
+          <div class="team-member">
+            <div class="avatar"><div class="avatar-letter">A</div></div>
+            <div>
+              <div class="member-name">Norin Fatima</div>
+              <div class="member-role">AI / ML Lead</div>
+              <div class="member-id">Roll No: BSITF24M21</div>
+              <div class="member-skills">
+                <span class="skill">TensorFlow</span>
+                <span class="skill">CGAN</span>
+                <span class="skill">Training</span>
+              </div>
+            </div>
+          </div>
+          <div class="team-member">
+            <div class="avatar"><div class="avatar-letter">B</div></div>
+            <div>
+              <div class="member-name">Ayesha Hashmi</div>
+              <div class="member-role">Backend Developer</div>
+              <div class="member-id">Roll No: BSITF24M25</div>
+              <div class="member-skills">
+                <span class="skill">Django</span>
+                <span class="skill">PostgreSQL</span>
+                <span class="skill">API</span>
+              </div>
+            </div>
+          </div>
+          <div class="team-member">
+            <div class="avatar"><div class="avatar-letter">C</div></div>
+            <div>
+              <div class="member-name">Emania</div>
+              <div class="member-role">Frontend &amp; Data</div>
+              <div class="member-id">Roll No: BSITF24M18</div>
+              <div class="member-skills">
+                <span class="skill">HTML/CSS</span>
+                <span class="skill">JavaScript</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plot Sizes -->
+      <div class="card">
+        <div class="card-label">Supported Plot Configurations</div>
+        <div style="display:flex;flex-direction:column;gap:10px;">
+
+          <div class="plot-card">
+            <div class="plot-head">
+              <div class="plot-n">5</div>
+              <div class="plot-u">Marla</div>
+              <div class="plot-sq">≈ 125 sq.yd</div>
+            </div>
+            <div class="plot-rooms">
+              <div class="plot-room-row"><span class="room-n">🛏️ Beds</span><span class="room-v">2–3</span></div>
+              <div class="plot-room-row"><span class="room-n">🚿 Baths</span><span class="room-v">1–2</span></div>
+              <div class="plot-room-row"><span class="room-n">🍳 Kitchen</span><span class="room-v">1</span></div>
+              <div class="plot-room-row"><span class="room-n">🛋️ Lounge</span><span class="room-v">1</span></div>
+            </div>
+          </div>
+
+          <div class="plot-card">
+            <div class="plot-head">
+              <div class="plot-n">10</div>
+              <div class="plot-u">Marla</div>
+              <div class="plot-sq">≈ 250 sq.yd</div>
+            </div>
+            <div class="plot-rooms">
+              <div class="plot-room-row"><span class="room-n">🛏️ Beds</span><span class="room-v">3–4</span></div>
+              <div class="plot-room-row"><span class="room-n">🚿 Baths</span><span class="room-v">2–3</span></div>
+              <div class="plot-room-row"><span class="room-n">🍳 Kitchen</span><span class="room-v">1</span></div>
+              <div class="plot-room-row"><span class="room-n">🛋️ Lounges</span><span class="room-v">1–2</span></div>
+            </div>
+          </div>
+
+          <div class="plot-card">
+            <div class="plot-head">
+              <div class="plot-n">20</div>
+              <div class="plot-u">Marla</div>
+              <div class="plot-sq">≈ 500 sq.yd</div>
+            </div>
+            <div class="plot-rooms">
+              <div class="plot-room-row"><span class="room-n">🛏️ Beds</span><span class="room-v">4–6</span></div>
+              <div class="plot-room-row"><span class="room-n">🚿 Baths</span><span class="room-v">3–4</span></div>
+              <div class="plot-room-row"><span class="room-n">🍳 Kitchen</span><span class="room-v">1–2</span></div>
+              <div class="plot-room-row"><span class="room-n">🚗 Garage</span><span class="room-v">1–2</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div><!-- /col-right -->
+
+  </div><!-- /main-grid -->
+
+
+  <!-- ── FOOTER ── -->
+  <div class="footer">
+    <div class="footer-l">
+      <div class="footer-logo">
+        <svg viewBox="0 0 24 24"><path d="M3 3h8v8H3V3zm0 10h8v8H3v-8zm10-10h8v8h-8V3zm0 10h4v4h-4v-4zm4 4h4v4h-4v-4zm-4 4h4v-4h-4v4z"/></svg>
+      </div>
+      <div>
+        <div class="footer-brand">Floor Plan Generator Model Development</div>
+        <div class="footer-univ">Baba Guru Nanank University Nankana Sahib</div>
+      </div>
+    </div>
+    <div class="footer-c">
+      <div class="footer-sup-l">Supervised by</div>
+      <div class="footer-sup-v">Sir Hassan</div>
+    </div>
+    <div class="footer-r">
+      <p>Python · Django · PostgreSQL · TensorFlow · CGAN</p>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
